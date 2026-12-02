@@ -2,7 +2,7 @@
 site_name = "TestQtCreatorProFile"
 site_url = "https://richelbilderbeek.github.io/TestQtCreatorProFile/"
 repo_url = "https://github.com/richelbilderbeek/TestQtCreatorProFile"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
